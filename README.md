@@ -1,115 +1,107 @@
-## Hi there 👋
 
-<h1 align="center">Jose Fernando Sierra Guevara</h1>
+<div align="center">
 
-<h3 align="center">Full Stack Developer | Systems Engineering</h3>
+# Jose Fernando Sierra Guevara
 
-<p align="center">
-  Building software solutions for real-world problems.
-</p>
+### Full Stack Developer · SaaS · Application Security
 
-<p align="center">
-  Cartagena, Colombia
-</p>
+Systems Engineering | Universidad de Cartagena  
+Cartagena, Colombia
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MapacheProgramer)
+![Followers](https://img.shields.io/github/followers/MapacheProgramer?style=for-the-badge&logo=github&label=Followers)
+
+</div>
 
 ---
 
 ## About Me
 
-I'm a Full Stack Developer and Systems Engineering student at Universidad de Cartagena, focused on building modern web applications, SaaS platforms and business-oriented software solutions.
+I'm a Full Stack Developer and Systems Engineering student at Universidad de Cartagena.
 
-- Full Stack Web Development
-- SaaS and Multi-tenant Applications
-- Database Design and Management
-- Software Architecture and Security
-- CI/CD and Deployment Automation
+My interests include building business-oriented software, SaaS platforms, secure web applications and reliable database architectures.
+
+- Currently developing **Vuelvo**, a multi-tenant SaaS platform.
+- Focused on application security and software quality.
+- Interested in database architecture, automation and DevOps.
+- Open to professional opportunities and technical collaboration.
 
 ---
 
-## Tech Stack
+## Technology Stack
 
-### Frontend
+### Frontend Development
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+[![Frontend](https://skillicons.dev/icons?i=react,js,html,css,vite)](https://skillicons.dev)
 
 ### Backend & Databases
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+[![Backend](https://skillicons.dev/icons?i=supabase,postgres,java)](https://skillicons.dev)
 
-### DevOps & Tools
+### DevOps & Development Tools
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+[![Tools](https://skillicons.dev/icons?i=git,github,githubactions,netlify,vscode)](https://skillicons.dev)
 
 ---
 
-## Application Security
+## Application Security & DevSecOps
 
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![RBAC](https://img.shields.io/badge/RBAC-334155?style=for-the-badge)
-![RLS](https://img.shields.io/badge/RLS-4169E1?style=for-the-badge)
-![AppSec](https://img.shields.io/badge/AppSec-0F766E?style=for-the-badge)
+Practical experience with security controls in multi-tenant SaaS applications through the development of Vuelvo.
 
-Practical security experience through SaaS development:
-
-- Authentication and authorization.
-- Role-based access control (RBAC).
-- Row Level Security (RLS).
-- Multi-tenant data isolation.
-- PostgreSQL and API security.
-- Principle of least privilege.
-- Secure file storage.
-- Security testing and regression automation.
-- Database backup and recovery.
+| Area | Implemented controls |
+| --- | --- |
+| Identity & Access | Authentication, authorization, JWT and RBAC |
+| Database Security | PostgreSQL, RLS and least privilege |
+| SaaS Security | Multi-tenant data isolation |
+| API Security | Restricted RPC execution and permission validation |
+| Storage Security | Authorized uploads and access policies |
+| Software Quality | Security testing and automated regression |
+| Data Integrity | SHA-256 verification, backups and recovery |
+| DevSecOps | CI/CD and environment isolation |
 
 ---
 
 ## Featured Projects
 
-### Vuelvo — SaaS Platform
+### Vuelvo
 
-A customer loyalty and business management platform designed for small and medium-sized businesses.
+**Multi-tenant SaaS · Customer Loyalty · Business Management**
 
-- Multi-tenant architecture
-- Customer loyalty and rewards
-- Sales and inventory management
-- Business analytics
-- Google Wallet integration
-- Role-based access control
-- Automated testing and CI/CD
+A platform designed to help businesses manage customer loyalty, sales, inventory and business operations.
 
-### E-commerce & Inventory Platform
+**Key features:**
 
-An e-commerce solution focused on inventory integration, online payments, order management and administrative tools.
+- Digital loyalty programs and rewards.
+- Customer and inventory management.
+- Sales management and business analytics.
+- Google Wallet integration.
+- Role-based access control.
+- Multi-tenant database architecture.
+- Automated testing and CI/CD.
 
-- Database management
-- Payment gateway integration
-- Docker-based deployment
-- Automated testing
-- Inventory synchronization
+**Technologies:** React, JavaScript, Vite, Supabase, PostgreSQL and GitHub Actions.
 
-### InvLab — Inventory Management
+`Private source code`
 
-A web-based inventory management system.
+---
+
+### InvLab
+
+**Inventory Management System**
+
+A web application designed for online inventory management.
+
+**Technologies:** React, JavaScript, Vite and Supabase.
 
 [View repository](https://github.com/MapacheProgramer/InvLab)
 
-### Edificio Inteligente
+---
 
-A Java-based software development project.
+### GearUp
 
-[View repository](https://github.com/MapacheProgramer/Edificio-Inteligente)
+**Software Development Project**
+
+[View repository](https://github.com/MapacheProgramer/GearUp)
 
 ---
 
@@ -123,21 +115,33 @@ Cartagena, Colombia
 
 ---
 
-## Professional Interests
+## Areas of Interest
 
+- Software Engineering & Architecture
 - Full Stack Development
-- Software Engineering
-- Cloud Computing & DevOps
-- Cybersecurity
 - SaaS Product Development
+- Application Security
+- Database Engineering
+- DevSecOps & Cloud Computing
 
 ---
 
-## Let's Connect
+## GitHub Activity
+
+<div align="center">
+
+[![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=MapacheProgramer&theme=github-compact&hide_border=true&area=true)](https://github.com/MapacheProgramer)
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MapacheProgramer)
 
-<p align="center">
-  Always learning. Always building.
-</p>
+**Build. Secure. Improve. Repeat.**
 
+</div>
