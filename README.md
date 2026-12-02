@@ -54,6 +54,27 @@ I'm a Full Stack Developer and Systems Engineering student at Universidad de Car
 
 ---
 
+## Application Security
+
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![RBAC](https://img.shields.io/badge/RBAC-334155?style=for-the-badge)
+![RLS](https://img.shields.io/badge/RLS-4169E1?style=for-the-badge)
+![AppSec](https://img.shields.io/badge/AppSec-0F766E?style=for-the-badge)
+
+Practical security experience through SaaS development:
+
+- Authentication and authorization.
+- Role-based access control (RBAC).
+- Row Level Security (RLS).
+- Multi-tenant data isolation.
+- PostgreSQL and API security.
+- Principle of least privilege.
+- Secure file storage.
+- Security testing and regression automation.
+- Database backup and recovery.
+
+---
+
 ## Featured Projects
 
 ### Vuelvo — SaaS Platform
