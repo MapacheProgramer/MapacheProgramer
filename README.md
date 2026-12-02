@@ -1,15 +1,12 @@
 
 <div align="center">
 
-# Jose Fernando Sierra Guevara
+<img src="./banner.svg" width="100%" alt="Jose Fernando Sierra Guevara — Full Stack Developer"/>
 
-### Full Stack Developer · SaaS · Application Security
+<br/>
 
-Systems Engineering | Universidad de Cartagena  
+Systems Engineering Student | Universidad de Cartagena  
 Cartagena, Colombia
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MapacheProgramer)
-![Followers](https://img.shields.io/github/followers/MapacheProgramer?style=for-the-badge&logo=github&label=Followers)
 
 </div>
 
@@ -17,13 +14,12 @@ Cartagena, Colombia
 
 ## About Me
 
-I'm a Full Stack Developer and Systems Engineering student at Universidad de Cartagena.
-
-My interests include building business-oriented software, SaaS platforms, secure web applications and reliable database architectures.
+I'm a Full Stack Developer and Systems Engineering student at Universidad de Cartagena, focused on building secure, reliable and business-oriented software solutions.
 
 - Currently developing **Vuelvo**, a multi-tenant SaaS platform.
+- Interested in software architecture and database engineering.
 - Focused on application security and software quality.
-- Interested in database architecture, automation and DevOps.
+- Passionate about automation and continuous improvement.
 - Open to professional opportunities and technical collaboration.
 
 ---
@@ -32,29 +28,36 @@ My interests include building business-oriented software, SaaS platforms, secure
 
 ### Frontend Development
 
-[![Frontend](https://skillicons.dev/icons?i=react,js,html,css,vite)](https://skillicons.dev)
+![Frontend](https://skillicons.dev/icons?i=react,js,html,css,vite)
 
 ### Backend & Databases
 
-[![Backend](https://skillicons.dev/icons?i=supabase,postgres,java)](https://skillicons.dev)
+![Backend](https://skillicons.dev/icons?i=supabase,postgres)
 
 ### DevOps & Development Tools
 
-[![Tools](https://skillicons.dev/icons?i=git,github,githubactions,netlify,vscode)](https://skillicons.dev)
+![Tools](https://skillicons.dev/icons?i=git,github,githubactions,netlify,vscode)
+
+### Foundational Knowledge
+
+![Java](https://skillicons.dev/icons?i=java)
+
+Java — Basic programming knowledge.
 
 ---
 
 ## Application Security & DevSecOps
 
-Practical experience with security controls in multi-tenant SaaS applications through the development of Vuelvo.
+Security controls implemented and tested throughout the development of Vuelvo.
 
 | Area | Implemented controls |
-| --- | --- |
+| :--- | :--- |
 | Identity & Access | Authentication, authorization, JWT and RBAC |
 | Database Security | PostgreSQL, RLS and least privilege |
 | SaaS Security | Multi-tenant data isolation |
 | API Security | Restricted RPC execution and permission validation |
 | Storage Security | Authorized uploads and access policies |
+| Abuse Prevention | Rate limiting |
 | Software Quality | Security testing and automated regression |
 | Data Integrity | SHA-256 verification, backups and recovery |
 | DevSecOps | CI/CD and environment isolation |
@@ -65,23 +68,26 @@ Practical experience with security controls in multi-tenant SaaS applications th
 
 ### Vuelvo
 
-**Multi-tenant SaaS · Customer Loyalty · Business Management**
+**Multi-tenant SaaS Platform**
 
-A platform designed to help businesses manage customer loyalty, sales, inventory and business operations.
+A business management and customer loyalty platform designed to help small and medium-sized businesses digitalize their operations.
 
-**Key features:**
+**Core features**
 
 - Digital loyalty programs and rewards.
-- Customer and inventory management.
-- Sales management and business analytics.
-- Google Wallet integration.
+- QR-based customer identification.
+- Sales and inventory management.
+- Customer management and business analytics.
+- Google Wallet integration, validated in TEST.
 - Role-based access control.
 - Multi-tenant database architecture.
 - Automated testing and CI/CD.
 
-**Technologies:** React, JavaScript, Vite, Supabase, PostgreSQL and GitHub Actions.
+**Technology stack**
 
-`Private source code`
+![Vuelvo Stack](https://skillicons.dev/icons?i=react,js,vite,supabase,postgres,githubactions,netlify)
+
+`Private source code` · `Active development`
 
 ---
 
@@ -89,11 +95,13 @@ A platform designed to help businesses manage customer loyalty, sales, inventory
 
 **Inventory Management System**
 
-A web application designed for online inventory management.
+A web application designed to simplify online inventory management.
 
-**Technologies:** React, JavaScript, Vite and Supabase.
+**Technology stack**
 
-[View repository](https://github.com/MapacheProgramer/InvLab)
+![InvLab Stack](https://skillicons.dev/icons?i=react,js,vite,supabase)
+
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MapacheProgramer/InvLab)
 
 ---
 
@@ -101,7 +109,7 @@ A web application designed for online inventory management.
 
 **Software Development Project**
 
-[View repository](https://github.com/MapacheProgramer/GearUp)
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MapacheProgramer/GearUp)
 
 ---
 
@@ -109,13 +117,12 @@ A web application designed for online inventory management.
 
 **Universidad de Cartagena**
 
-Systems Engineering
-
+Systems Engineering  
 Cartagena, Colombia
 
 ---
 
-## Areas of Interest
+## Professional Interests
 
 - Software Engineering & Architecture
 - Full Stack Development
@@ -126,19 +133,9 @@ Cartagena, Colombia
 
 ---
 
-## GitHub Activity
-
 <div align="center">
 
-[![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=MapacheProgramer&theme=github-compact&hide_border=true&area=true)](https://github.com/MapacheProgramer)
-
-</div>
-
----
-
-<div align="center">
-
-### Let's Connect
+## Let's Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MapacheProgramer)
 
