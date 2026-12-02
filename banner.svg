@@ -1,35 +1,24 @@
-
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Jose Fernando Sierra Guevara — Full Stack Developer</title>
+  <desc id="desc">SaaS development, application security and software engineering.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#080f1c"/>
-      <stop offset="1" stop-color="#122c44"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#7394b1" stroke-opacity=".13"/>
-    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080f1c"/><stop offset="1" stop-color="#122c44"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7394b1" stroke-opacity=".10"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#258ac0" stop-opacity=".20"/><stop offset="1" stop-color="#258ac0" stop-opacity="0"/></radialGradient>
   </defs>
-
-  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
-
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="url(#grid)" stroke="#35536a" stroke-opacity=".7"/>
+  <ellipse cx="600" cy="145" rx="510" ry="170" fill="url(#glow)"/>
   <g fill="none" stroke="#5bb7e4" stroke-width="1.5" opacity=".38">
-    <path d="M0 57H110L165 112H215 M0 94H75L122 141H175 M0 270H105L165 210H223"/>
-    <path d="M1200 57H1090L1035 112H985 M1200 94H1125L1078 141H1025 M1200 270H1095L1035 210H977"/>
-    <circle cx="215" cy="112" r="4"/>
-    <circle cx="175" cy="141" r="4"/>
-    <circle cx="223" cy="210" r="4"/>
-    <circle cx="985" cy="112" r="4"/>
-    <circle cx="1025" cy="141" r="4"/>
-    <circle cx="977" cy="210" r="4"/>
+    <path d="M0 57H110L165 112H215M0 94H75L122 141H175M0 270H105L165 210H223M1200 57H1090L1035 112H985M1200 94H1125L1078 141H1025M1200 270H1095L1035 210H977"/>
+    <circle cx="215" cy="112" r="4"/><circle cx="175" cy="141" r="4"/><circle cx="223" cy="210" r="4"/><circle cx="985" cy="112" r="4"/><circle cx="1025" cy="141" r="4"/><circle cx="977" cy="210" r="4"/>
   </g>
-
   <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
-    <text x="600" y="65" font-size="16" font-weight="600" letter-spacing="5" fill="#8bd5fb">SOFTWARE ENGINEERING</text>
-    <text x="600" y="129" font-size="45" font-weight="700" fill="#f2f7fd">Jose Fernando Sierra Guevara</text>
-    <text x="600" y="176" font-size="27" fill="#a9d8f5">Full Stack Developer</text>
-    <path d="M420 202H780" stroke="#55b7e3"/>
+    <text x="600" y="72" font-size="15" font-weight="600" letter-spacing="5" fill="#8bd5fb">SOFTWARE ENGINEERING</text>
+    <text x="600" y="132" font-size="45" font-weight="700" fill="#f2f7fd">Jose Fernando Sierra Guevara</text>
+    <text x="600" y="177" font-size="25" font-weight="500" fill="#a9d8f5">Full Stack Developer</text>
+    <path d="M420 202H780" stroke="#55b7e3" stroke-opacity=".7"/>
     <text x="600" y="235" font-size="17" letter-spacing="2" fill="#c3d3e3">SAAS DEVELOPMENT / APPLICATION SECURITY</text>
-    <text x="600" y="277" font-size="16" fill="#9db3c8">Universidad de Cartagena · Colombia</text>
+    <text x="600" y="277" font-size="15" fill="#9db3c8">Universidad de Cartagena · Colombia</text>
   </g>
 </svg>

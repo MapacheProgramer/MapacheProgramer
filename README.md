@@ -1,141 +1,95 @@
-
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Jose Fernando Sierra Guevara — Full Stack Developer"/>
-
-<br/>
-
-Systems Engineering Student | Universidad de Cartagena  
-Cartagena, Colombia
+<img src="./banner.svg" alt="Jose Fernando Sierra Guevara — Full Stack Developer" width="100%" />
 
 </div>
 
----
-
 ## About Me
 
-I'm a Full Stack Developer and Systems Engineering student at Universidad de Cartagena, focused on building secure, reliable and business-oriented software solutions.
+I'm a Full Stack Developer and Systems Engineering student at Universidad de Cartagena, Colombia. I focus on business-oriented web applications, SaaS platforms, application security and software quality.
 
 - Currently developing **Vuelvo**, a multi-tenant SaaS platform.
-- Interested in software architecture and database engineering.
-- Focused on application security and software quality.
-- Passionate about automation and continuous improvement.
+- Interested in database architecture, automation and DevOps.
 - Open to professional opportunities and technical collaboration.
-
----
 
 ## Technology Stack
 
-### Frontend Development
+### Frontend
 
-![Frontend](https://skillicons.dev/icons?i=react,js,html,css,vite)
+![React, JavaScript, HTML, CSS and Vite](https://skillicons.dev/icons?i=react,js,html,css,vite)
 
 ### Backend & Databases
 
-![Backend](https://skillicons.dev/icons?i=supabase,postgres)
+![Supabase and PostgreSQL](https://skillicons.dev/icons?i=supabase,postgres)
 
-### DevOps & Development Tools
+### Development & DevOps Tools
 
-![Tools](https://skillicons.dev/icons?i=git,github,githubactions,netlify,vscode)
+![Git, GitHub, GitHub Actions, Netlify and VS Code](https://skillicons.dev/icons?i=git,github,githubactions,netlify,vscode)
 
 ### Foundational Knowledge
 
 ![Java](https://skillicons.dev/icons?i=java)
 
-Java — Basic programming knowledge.
-
----
+Java — foundational knowledge.
 
 ## Application Security & DevSecOps
 
-Security controls implemented and tested throughout the development of Vuelvo.
+Practical exposure to security controls through the development of Vuelvo.
 
-| Area | Implemented controls |
-| :--- | :--- |
+| Area | Project experience |
+| --- | --- |
 | Identity & Access | Authentication, authorization, JWT and RBAC |
 | Database Security | PostgreSQL, RLS and least privilege |
 | SaaS Security | Multi-tenant data isolation |
-| API Security | Restricted RPC execution and permission validation |
+| API Security | Restricted RPC execution and server-side permission validation |
 | Storage Security | Authorized uploads and access policies |
-| Abuse Prevention | Rate limiting |
 | Software Quality | Security testing and automated regression |
-| Data Integrity | SHA-256 verification, backups and recovery |
+| Data Integrity | SHA-256 verification, backups and recovery tests |
 | DevSecOps | CI/CD and environment isolation |
-
----
 
 ## Featured Projects
 
 ### Vuelvo
 
-**Multi-tenant SaaS Platform**
+**Multi-tenant SaaS · Customer loyalty · Business management**
 
-A business management and customer loyalty platform designed to help small and medium-sized businesses digitalize their operations.
+A platform for managing customer loyalty, sales, inventory and business operations.
 
-**Core features**
+- Digital loyalty programs, rewards and business analytics.
+- Sales, customer and inventory management.
+- Google Wallet integration (tested in development).
+- Role-based access and multi-tenant data isolation.
+- Automated regression testing and CI/CD.
 
-- Digital loyalty programs and rewards.
-- QR-based customer identification.
-- Sales and inventory management.
-- Customer management and business analytics.
-- Google Wallet integration, validated in TEST.
-- Role-based access control.
-- Multi-tenant database architecture.
-- Automated testing and CI/CD.
+**Stack:** React, JavaScript, Vite, Supabase, PostgreSQL, GitHub Actions.
 
-**Technology stack**
+*Private source code.*
 
-![Vuelvo Stack](https://skillicons.dev/icons?i=react,js,vite,supabase,postgres,githubactions,netlify)
-
-`Private source code` · `Active development`
-
----
-
-### InvLab
+### [InvLab](https://github.com/MapacheProgramer/InvLab)
 
 **Inventory Management System**
 
-A web application designed to simplify online inventory management.
+A web application for online inventory management.
 
-**Technology stack**
-
-![InvLab Stack](https://skillicons.dev/icons?i=react,js,vite,supabase)
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MapacheProgramer/InvLab)
-
----
+**Stack:** React, JavaScript, Vite and Supabase.
 
 ### GearUp
 
 **Software Development Project**
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MapacheProgramer/GearUp)
-
----
-
 ## Education
 
-**Universidad de Cartagena**
+**Universidad de Cartagena** — Systems Engineering (in progress).
 
-Systems Engineering  
-Cartagena, Colombia
+## Areas of Interest
 
----
-
-## Professional Interests
-
-- Software Engineering & Architecture
-- Full Stack Development
-- SaaS Product Development
-- Application Security
-- Database Engineering
-- DevSecOps & Cloud Computing
+Software architecture · Full Stack development · SaaS · Application security · Database engineering · DevSecOps
 
 ---
 
 <div align="center">
 
-## Let's Connect
+### Let's Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MapacheProgramer)
 
