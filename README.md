@@ -87,12 +87,18 @@ Software architecture · Full Stack development · SaaS · Application security 
 
 ---
 
+
 <div align="center">
 
-### Let's Connect
+## Let's Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MapacheProgramer)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jose-sierra-012a8b453/)
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jfsg000@gmail.com)
 
 **Build. Secure. Improve. Repeat.**
+
+</div>
+
 
 </div>
